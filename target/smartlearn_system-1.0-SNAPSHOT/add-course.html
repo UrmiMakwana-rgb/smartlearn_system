@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Add Course</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <script>src = "script.js";</script>
+    </head>
+    <body>
+        <script>validateRegister;</script>
+
+        <div class="navbar">Add Course</div>
+
+        <div class="container">
+            <form action="AddCourseServlet1" method="post">
+
+                <label>Course Title:</label>
+                <input type="text" name="title" required>
+
+                <label>Description:</label>
+                <textarea name="description" required></textarea>
+
+                <label>Instructor Name:</label>
+                <input type="text" name="instructor" required>
+
+                <label>Created By</label>
+                <input type="text" name="CreatedBy" required>
+
+                <button type="submit">Add Course</button>
+            </form>
+        </div>
+
+    </body>
+</html>

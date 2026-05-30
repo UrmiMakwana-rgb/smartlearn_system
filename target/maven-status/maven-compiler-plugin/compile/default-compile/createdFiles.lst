@@ -1,0 +1,17 @@
+com\smartlearn\servlet\ViewCourseServlet.class
+com\smartlearn\dao\UserDAO.class
+com\smartlearn\servlet\DeleteCourseServlet.class
+com\smartlearn\servlet\UpdateCourseServlet.class
+com\smartlearn\model\Course.class
+com\smartlearn\dao\CourseDAO.class
+com\smartlearn\servlet\AddCourseServlet1.class
+com\smartlearn\servlet\LogoutServlet.class
+com\smartlearn\model\TestConnection.class
+com\smartlearn_system\resources\JakartaEE11Resource.class
+com\smartlearn\model\DBConnection.class
+com\smartlearn\model\User.class
+com\smartlearn\servlet\AddCourseServlet.class
+com\smartlearn\servlet\LoginServlet.class
+com\smartlearn\filter\AuthFilter.class
+com\smartlearn\servlet\RegisterServlet.class
+com\smartlearn_system\JakartaRestConfiguration.class
